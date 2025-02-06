@@ -12,6 +12,7 @@ This system can be expanded by other developers, allowing:
 ### 📖 **Developer Guides**
 | Topic | Description |
 |--------|------------|
+| [How to Add Rot N' Putrid as a Dependency](https://github.com/vowxky/RotNPutrid/wiki/How-to-Add-the-Dependency) | Include the mod as a dependency in your project. |
 | [How to Add Armor to the Rot System](https://github.com/vowxky/RotNPutrid/wiki/How-to-Add-Armor-to-Rot-System) | Register new armors that suffer from the rot effect. |
 | [How to Add Custom Blocks to the Rot System](https://github.com/vowxky/RotNPutrid/wiki/How-to-Add-Custom-Blocks-to-Rot-System) | Register new blocks that decay and apply the rot effect. |
 
